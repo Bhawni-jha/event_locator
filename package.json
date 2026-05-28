@@ -1,0 +1,33 @@
+{
+  "name": "event-locator",
+  "version": "1.0.0",
+  "description": "Simple Event Locator API using Node, Express and MongoDB",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "test": "jest --runInBand"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "mongoose": "^7.5.2",
+    "morgan": "^1.10.0"
+  },
+  "devDependencies": {
+    "jest": "^29.6.2",
+    "mongodb-memory-server": "^8.14.0",
+    "nodemon": "^3.0.1",
+    "supertest": "^6.3.3",
+    "mockingoose": "^2.14.0"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "verbose": true
+  },
+  "type": "commonjs"
+}
