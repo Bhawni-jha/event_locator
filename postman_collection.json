@@ -1,0 +1,115 @@
+{
+  "info": {
+    "name": "Event Locator API",
+    "description": "Complete API testing collection for Event Locator",
+    "version": "1.0.0"
+  },
+  "item": [
+    {
+      "name": "Health Check",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3003/",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "3003"
+        }
+      }
+    },
+    {
+      "name": "Create Event",
+      "request": {
+        "method": "POST",
+        "header": [{"key": "Content-Type", "value": "application/json"}],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"title\": \"Tech Conference 2026\", \"coordinates\": [77.5946, 12.9716], \"startAt\": \"2026-06-15T09:00:00Z\"}"
+        },
+        "url": {
+          "raw": "http://localhost:3003/api/events",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "3003",
+          "path": ["api", "events"]
+        }
+      }
+    },
+    {
+      "name": "Get All Events",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:3003/api/events",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "3003",
+          "path": ["api", "events"]
+        }
+      }
+    },
+    {
+      "name": "Get Event by ID",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:3003/api/events/{{event_id}}",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "3003",
+          "path": ["api", "events", "{{event_id}}"]
+        }
+      }
+    },
+    {
+      "name": "Update Event",
+      "request": {
+        "method": "PUT",
+        "header": [{"key": "Content-Type", "value": "application/json"}],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"title\": \"Updated Event\"}"
+        },
+        "url": {
+          "raw": "http://localhost:3003/api/events/{{event_id}}",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "3003",
+          "path": ["api", "events", "{{event_id}}"]
+        }
+      }
+    },
+    {
+      "name": "Delete Event",
+      "request": {
+        "method": "DELETE",
+        "url": {
+          "raw": "http://localhost:3003/api/events/{{event_id}}",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "3003",
+          "path": ["api", "events", "{{event_id}}"]
+        }
+      }
+    },
+    {
+      "name": "Find Nearby Events (5km)",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:3003/api/events/nearby?lng=77.5946&lat=12.9716&maxDistance=5000",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "3003",
+          "path": ["api", "events", "nearby"],
+          "query": [
+            {"key": "lng", "value": "77.5946"},
+            {"key": "lat", "value": "12.9716"},
+            {"key": "maxDistance", "value": "5000"}
+          ]
+        }
+      }
+    }
+  ]
+}
